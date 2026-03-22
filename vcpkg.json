@@ -1,0 +1,14 @@
+{
+  "name": "hachi-project",
+  "version": "0.0.1",
+  "dependencies": [
+    {
+      "name": "sdl3",
+      "features": [
+        "vulkan"
+      ]
+    },
+    "sdl3-image",
+    "sdl3-ttf"
+  ]
+}
